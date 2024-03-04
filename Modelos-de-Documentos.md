@@ -1,14 +1,14 @@
-Estão disponíveis para os alunos da disciplina, os seguintes documentos, classificados por data de entrega:
+Os alunos da disciplina terão ao longo do semestre os seguintes documentos, classificados por data de entrega:
 
 **Para 30 de abril, primeira entrega do semestre: DEFINIÇÃO DO PROJETO**
 * Formulário e Instruções para a entrega da definição do projeto
 
 **Para 30 de junho, segunda entrega do semestre: CONCLUSÃO DO PROJETO**
-* Formulário e Instruções para a entrega dos resultados do projeto
+* Modelo da Wiki e Instruções para a entrega de cada parte do projeto
 * Folha de Avaliação para o(a) orientador(a) preencher e assinar
 
 **Para 29 de agosto, segunda entrega ATRASADA do semestre: CONCLUSÃO ATRASADA DO PROJETO**
-* Formulário e Instruções para a entrega dos resultados do projeto
+* Modelo da Wiki e Instruções para a entrega de cada parte do projeto
 * Folha de Avaliação de Projeto Atrasado para o(a) orientador(a) preencher e assinar
 
 ***
