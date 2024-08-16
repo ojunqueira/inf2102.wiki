@@ -1,6 +1,6 @@
 Os alunos da disciplina terão ao longo do semestre os seguintes documentos, classificados por data de entrega:
 
-**Para 13 de setembro, primeira entrega do semestre:** [DEFINIÇÃO DO PROJETO](https://github.com/siecken/inf2102-PUC.Rio/wiki/DEFINI%C3%87%C3%83O-DO-PROJETO)
+**Para 13 de setembro, primeira entrega do semestre:** [DEFINIÇÃO DO PROJETO](https://github.com/siecken/inf2102-PUC.Rio/wiki/DEFINI%C3%87%C3%83O-DO-PROJETO-(2024%E2%80%902))
 * Formulário e Instruções para a entrega da definição do projeto
 
 **Para 6 de dezembro, segunda entrega do semestre:** [CONCLUSÃO DO PROJETO](https://drive.google.com/drive/folders/1pMgVnewhF8tJxvvgHdOi5-S_pV5vW-5C?usp=drive_link)
