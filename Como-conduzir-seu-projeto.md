@@ -15,4 +15,5 @@ Por favor, comente no espaço para "Observações" a sua avaliação **para os q
 
 ## Informações para Estudantes de INF2102
 
-(Material em atualização)
+### Suas Datas Críticas
+* **11 de abril: Entrega da Definição do Projeto** (use [esta ficha](https://docs.google.com/document/d/1FOMyQC7tj1nnlCNTSi7Wn2AXTsFSYbXl/edit?usp=drive_link&ouid=106863151316309590148&rtpof=true&sd=true))
