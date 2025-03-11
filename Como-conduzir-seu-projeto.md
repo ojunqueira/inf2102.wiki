@@ -16,4 +16,8 @@ Por favor, comente no espaço para "Observações" a sua avaliação **para os q
 ## Informações para Estudantes de INF2102
 
 ### Suas Datas Críticas
-* **11 de abril: Entrega da Definição do Projeto** (use [esta ficha](https://docs.google.com/document/d/1FOMyQC7tj1nnlCNTSi7Wn2AXTsFSYbXl/edit?usp=drive_link&ouid=106863151316309590148&rtpof=true&sd=true))
+* **11 de abril: Entrega da Definição do Projeto** (Use [esta ficha](https://docs.google.com/document/d/1FOMyQC7tj1nnlCNTSi7Wn2AXTsFSYbXl/edit?usp=drive_link&ouid=106863151316309590148&rtpof=true&sd=true).)
+* **4 de julho: Entrega do Projeto Final de Programação (Veja [esta seção](https://github.com/siecken/inf2102-PUC.Rio/wiki/Modelos-de-Documentos-(2025%E2%80%901) com informações e modelos de documentos para entrega.)
+
+### Como Entregar
+* Use o sistema de EAD da PUC-Rio, página da disciplina, para enviar as fichas preenchidas.
