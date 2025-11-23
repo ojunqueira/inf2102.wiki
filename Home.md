@@ -207,6 +207,20 @@ graph TD
 - **Pós-processamento:** As previsões e valores reais, que estão normalizados, são revertidos para a escala original (`inverse_transform`) para que possam ser interpretados.
 - **Visualização:** Os dados na escala original são usados para gerar gráficos de dispersão e de resíduos, que são salvos como imagens.
 
+<img width="5400" height="2100" alt="OilPredPyTorchCNNLSTMModel_results_dashboard" src="https://github.com/user-attachments/assets/a283a856-6f17-4d06-b474-5fa1e8f1d377" />
+<img width="5400" height="2100" alt="OilPredPyTorchLSTMModel_results_dashboard" src="https://github.com/user-attachments/assets/0e7dbd34-5c32-4d94-9c65-72a56534ae5f" />
+<img width="5400" height="2100" alt="OilPredPyTorchMLPBatchNormModel_results_dashboard" src="https://github.com/user-attachments/assets/f618724f-4213-4920-88c6-8272d3e84d7b" />
+<img width="5400" height="2100" alt="OilPredPyTorchMLPDropoutModel_results_dashboard" src="https://github.com/user-attachments/assets/94598157-6044-4849-bf84-3f6868952355" />
+<img width="5400" height="2100" alt="OilPredPyTorchMLPSimpleModel_results_dashboard" src="https://github.com/user-attachments/assets/632e6bb8-d2c7-48b9-92d5-ba1b5c903378" />
+<img width="5400" height="2100" alt="OilPredTensorFlowCNNGRUModel_results_dashboard" src="https://github.com/user-attachments/assets/e2f3ddea-4181-428d-8f1e-b3a60db9d984" />
+<img width="5400" height="2100" alt="OilPredTensorFlowCNNLSTMModel_results_dashboard" src="https://github.com/user-attachments/assets/5b5a76b6-b957-4226-9d41-63281dbffef9" />
+<img width="5400" height="2100" alt="OilPredTensorFlowLSTMModel_results_dashboard" src="https://github.com/user-attachments/assets/c4326409-0944-4e0a-9554-8f517bf6ab72" />
+<img width="5400" height="2100" alt="OilPredTensorFlowMLPBatchNormModel_results_dashboard" src="https://github.com/user-attachments/assets/85c210b9-c97e-4413-968d-8f76114b2411" />
+<img width="5400" height="2100" alt="OilPredTensorFlowMLPDropoutModel_results_dashboard" src="https://github.com/user-attachments/assets/d6864c4f-c812-4f43-a4c2-e24aa7900615" />
+<img width="5400" height="2100" alt="OilPredTensorFlowMLPSimpleModel_results_dashboard" src="https://github.com/user-attachments/assets/6b22be37-c643-4a99-96f5-8d4d5a98f123" />
+<img width="5400" height="2100" alt="OilPredPyTorchCNNGRUModel_results_dashboard" src="https://github.com/user-attachments/assets/c08dfdc0-9737-428d-8687-6325a1f68b45" />
+
+
 ### Sobre o código
 
 Este projeto é desenvolvido em **Python 3.12**, utilizando `pipenv` para gerenciamento de dependências e ambientes virtuais, garantindo reprodutibilidade. A arquitetura do código é modular, facilitando a adição de novos modelos e a manutenção.
