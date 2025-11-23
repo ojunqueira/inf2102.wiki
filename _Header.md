@@ -1,4 +1,4 @@
-### Modelos de Previsão de Produção de Reservatórios de Petróleo
+### Análise Preditiva para Previsão de Declínio de Produção de Óleo
 
 _Geração de modelos de Machine Learning para prever a curva de produção de óleo a partir de dados de simulação de reservatórios._
 
